@@ -67,8 +67,8 @@ Responsible for:
 
 Instead of defining every firewall rule as a separate task, I created a variable containing the required ports:
 
-firewall_ports:
 ```
+firewall_ports:
   - 6443/tcp
   - 10250/tcp
   - 10256/tcp
